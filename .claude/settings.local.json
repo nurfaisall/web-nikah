@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(mkdir -p \"C:\\\\Users\\\\QA-INVESTIGASI\\\\Downloads\\\\PARYAN\\\\web-nikah\\\\src\\\\app\\\\demo\\\\[id]\")",
+      "Bash(mv \"C:\\\\Users\\\\QA-INVESTIGASI\\\\Downloads\\\\PARYAN\\\\web-nikah\\\\src\\\\app\\\\demo-[id]\\\\page.tsx\" \"C:\\\\Users\\\\QA-INVESTIGASI\\\\Downloads\\\\PARYAN\\\\web-nikah\\\\src\\\\app\\\\demo\\\\[id]\\\\page.tsx\")",
+      "Bash(rmdir \"C:\\\\Users\\\\QA-INVESTIGASI\\\\Downloads\\\\PARYAN\\\\web-nikah\\\\src\\\\app\\\\demo-[id]\")",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npx next *)"
+    ]
+  }
+}
